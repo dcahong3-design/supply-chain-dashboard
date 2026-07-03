@@ -1,0 +1,10 @@
+[theme]
+base = "light"
+primaryColor = "#2C5F7C"        # steel blue — actions and focus
+backgroundColor = "#F4F6F8"     # cool steel white
+secondaryBackgroundColor = "#E8ECEF"
+textColor = "#1B2733"           # deep slate ink
+font = "sans serif"
+
+[server]
+headless = true

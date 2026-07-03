@@ -1,0 +1,6 @@
+psycopg2-binary>=2.9
+faker>=24.0
+streamlit>=1.40
+pandas>=2.0
+plotly>=5.20
+sqlalchemy>=2.0
