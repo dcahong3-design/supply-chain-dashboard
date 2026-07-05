@@ -2,7 +2,10 @@
 Supply Chain Analytics Dashboard (Streamlit).
 
 Run:
-    DATABASE_URL=postgresql://scdash:scdash@localhost/supply_chain streamlit run app.py
+    DATABASE_URL = (
+    st.secrets.get("DATABASE_URL")
+    or os.environ.get("DATABASE_URL", "postgresql://scdash:scdash@localhost/supply_chain")
+)
 """
 
 import os
